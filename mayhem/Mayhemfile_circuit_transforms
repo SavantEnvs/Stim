@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: circuit_transforms
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/circuit_transforms/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_circuit_transforms
+    libfuzzer: true
+    timeout: 5

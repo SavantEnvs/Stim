@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: diagram
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/diagram/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_diagram
+    libfuzzer: true
+    timeout: 5

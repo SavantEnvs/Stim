@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: sample_dem
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sample_dem/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_sample_dem
+    libfuzzer: true
+    timeout: 5

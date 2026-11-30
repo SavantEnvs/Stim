@@ -1,0 +1,5 @@
+# Build outputs never enter the image context (build.sh regenerates them). .git is kept (history).
+mayhem/build-fuzz
+mayhem/build-test
+mayhem/out
+node_modules

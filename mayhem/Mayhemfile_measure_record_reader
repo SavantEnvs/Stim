@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: measure_record_reader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/measure_record_reader/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_measure_record_reader
+    libfuzzer: true
+    timeout: 5

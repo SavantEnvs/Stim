@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: analyze_errors
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/analyze_errors/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_analyze_errors
+    libfuzzer: true
+    timeout: 5

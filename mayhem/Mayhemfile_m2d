@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: m2d
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/m2d/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_m2d
+    libfuzzer: true
+    timeout: 5

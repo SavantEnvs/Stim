@@ -1,0 +1,9 @@
+project: savantenvs/Stim
+target: dem_search
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dem_search/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_dem_search
+    libfuzzer: true
+    timeout: 5
